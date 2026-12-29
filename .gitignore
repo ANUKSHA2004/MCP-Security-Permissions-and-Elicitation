@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+mcp_security_env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+audit_log.json
+audit_log.jsonl
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated test files
+data/new_file.txt
+data/ai_security_demo.txt
+
+# Cache
+.cache/
+.pytest_cache/
+.gradio/
+
+# Build
+build/
+dist/
+*.egg-info/
