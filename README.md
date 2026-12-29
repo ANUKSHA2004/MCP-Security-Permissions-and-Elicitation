@@ -29,10 +29,6 @@ host for interacting with MCP tools.
 - Enable natural language interaction with MCP tools.
 - Demonstrate user elicitation and confirmation workflows.
 
-## 🏗️ System Architecture
-
-![System Architecture](assets/system_architecture.png)
-
 ### Architecture Components
 
 | Component | Responsibility |
@@ -213,8 +209,6 @@ Sample content for testing
 
 The configured policy permits automatic file reading.
 
-![Allow Policy](assets/allow_policy.png)
-
 ---
 
 ### Test 2 — Deny Policy
@@ -235,7 +229,6 @@ Permission denied for tool: delete_file
 
 The permission manager blocks the operation before execution.
 
-![Deny Policy](assets/deny_policy.png)
 
 ---
 
@@ -256,8 +249,6 @@ The permission manager blocks the operation before execution.
 Permission required for tool: write_file
 ```
 
-![Approval Request](assets/ask_policy.png)
-
 After selecting **Approve & Execute**, the operation completes.
 
 **Observed Output**
@@ -266,11 +257,8 @@ After selecting **Approve & Execute**, the operation completes.
 Successfully wrote to new_file.txt
 ```
 
-![Approval Success](assets/approval_success.png)
-
 ## 🤖 AI Host Demonstration
 
-![AI Host](assets/ai_host.png)
 
 ### Natural Language File Reading
 
